@@ -11,7 +11,7 @@ export interface Pedido {
   status: "pendente" | "pago" | "cancelado";
 }
 
-const pedidos: Pedido[] = [
+let pedidos: Pedido[] = [
   { id: 1, cliente: "João", valor: 100, status: "pendente" },
   { id: 2, cliente: "Maria", valor: 200, status: "pago" },
   { id: 3, cliente: "Pedro", valor: 150, status: "cancelado" },
