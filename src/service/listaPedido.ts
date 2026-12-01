@@ -1,4 +1,4 @@
-import { Pedido } from "../pedido.js";
+import { Pedido } from "../types/pedidos.js"
 
 export async function listar(): Promise<Pedido[]> {
     const res = await fetch(`http://localhost:3333/pedido`)
