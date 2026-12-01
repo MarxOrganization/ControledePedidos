@@ -16,3 +16,19 @@ const pedidos: Pedido[] = [
   { id: 2, cliente: "Maria", valor: 200, status: "pago" },
   { id: 3, cliente: "Pedro", valor: 150, status: "cancelado" },
 ];
+
+function atualizarStatus(
+    id: number,
+    novoStatus: "pago" | "cancelado"
+): void {
+    const pedido = pedidos.find(p => p.id === id);
+
+    if (!pedido) {
+        console.error(`Aviso: Pedido com ID ${id} não encontrado.`);
+        return;
+    }
+
+    pedido.status = novoStatus;
+
+    console.log(`Status do pedido ${id} atualizado para "${novoStatus}".`);
+}
